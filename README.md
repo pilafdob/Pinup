@@ -36,6 +36,8 @@ Nicons is optional. If it is not installed or unavailable, Pinup automatically u
 
 Pinup makes no network requests and includes no telemetry, analytics, advertising, or accounts. It stores only its settings and the vault-relative paths, pin modes, and ordering of pinned items in Obsidian's plugin data. It does not modify notes, frontmatter, file contents, filenames, or folder names.
 
+See [PRIVACY.md](PRIVACY.md) for the full privacy notice.
+
 ## Credits
 
 - [Nicons](https://github.com/pilafdob/Nicons) — optional enhanced pin icon, created by [pilafdob](https://github.com/pilafdob).
