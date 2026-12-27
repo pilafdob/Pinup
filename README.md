@@ -1,6 +1,6 @@
 # Pinup
 
-Pinup adds two focused pinning modes to Obsidian's File Explorer without changing files, folders, note content, or frontmatter.
+Pinup is an Obsidian plugin that adds two focused pinning modes to Obsidian's File Explorer without changing files, folders, note content, or frontmatter.
 
 - **Pin** moves an item above its unpinned siblings inside the same folder. Multiple pins keep a deterministic order.
 - **Pin up** adds an item to a compact shelf at the top of the File Explorer list. The shelf scrolls with the list, and the original entry stays in place by default.
@@ -42,7 +42,7 @@ See [PRIVACY.md](PRIVACY.md) for the full privacy notice.
 
 - [Nicons](https://github.com/pilafdob/Nicons) — optional enhanced pin icon, created by [pilafdob](https://github.com/pilafdob).
 
-This Plugin was developed by Filip, @pilafdob.
+This Plugin was developed by Filip, @pilafdob. More projects by [pilafdob](https://pilafdob.github.io/).
 
 ## Known compatibility boundary
 
